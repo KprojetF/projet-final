@@ -3,8 +3,7 @@
 # Arrête le script si une commande échoue
 set -e
 
-# Récupère le chemin du dossier principal du projet
-cd "$(dirname "$0")/.."
+
 
 # Récupère les dernières modifications depuis GitHub
 git pull origin main
