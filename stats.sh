@@ -28,3 +28,10 @@ echo "$requests" | wc -l
 echo "Nombre d'erreurs 404 :"
 echo "$requests" | grep -c '" 404 ' || true
 
+# IP la plus active
+echo "IP la plus active :"
+echo "$requests" | cut -d' ' -f1 | sort | uniq -c | sort -rn | head -1
+
+# Page la plus demandée
+echo "Page la plus demandée :"
+echo "$requests" | cut -d'"' -f2 | cut -d' ' -f2 | sort | uniq -c | sort -rn | head -1
