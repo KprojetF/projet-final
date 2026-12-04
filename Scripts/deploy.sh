@@ -17,7 +17,3 @@ docker rm -f site 2>/dev/null || true
 
 # Lance un nouveau conteneur sur le port 8081
 docker run -d --name site -p 8081:80 projet-final
-
-
-exit 1
-fi
