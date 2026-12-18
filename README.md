@@ -39,7 +39,7 @@ Modifier le fichier /etc/hosts :
 sudo nano /etc/hosts
 Ajouter la ligne suivante :
 
-127.0.0. projet-final.test
+127.0.0.1 projet-final.test
 Enregistrer les modifications.
 
 Étape 3 — Vérifier les permissions des scripts
