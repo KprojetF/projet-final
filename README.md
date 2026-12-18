@@ -103,10 +103,9 @@ La branche principale est protégée par un ruleset afin de contrôler les inté
 
 | Tâche | Réalisée par |
 |---|---|
-| Écrire le script de statistiques `scripts/stats.sh` | Tachin Sri |
-| Écrire le script de déploiement `scripts/deploy.sh` | Tachin Sri |
+| Écrire le script de statistiques `scripts/stats.sh` | Tachin SRB |
+| Écrire le script de déploiement `scripts/deploy.sh` | Tachin SRB |
 | Créer le `Dockerfile` et le fichier `.dockerignore` | Kawther Bouadma |
 | Mise en ligne sur un serveur Linux | Kawther Bouadma |
-| Générer le site dans le dossier `site/` | Florian Mote |
-| Rédiger le `README.md` | Kawther Bouadma 
-
+| Générer le site dans le dossier `site/` | Florian Motte |
+| Rédiger le `README.md` | Kawther Bouadma | Florian Motte
